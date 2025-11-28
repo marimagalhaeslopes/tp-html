@@ -1,0 +1,33 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+body {
+    width: 953px;
+    height: 1440px;
+    background-color: lightgray;
+    align-content: center;
+}
+
+h1 {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 800;
+    font-size: 28px;
+}
+
+.content {
+    justify-items: center;
+}
+
+.fotos_de_viagem {
+    display: flex;
+    column-gap: 10px;
+
+}
+
+img {
+    width: 411px;
+}
+
+.img_2 {
+    object-fit: cover;
+}

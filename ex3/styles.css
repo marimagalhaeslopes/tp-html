@@ -1,0 +1,53 @@
+* {
+    padding: 0;
+}
+
+
+tr.table_box {
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    width: 250px;
+}
+
+thead {
+    display: flex;
+    width: 100%;
+}
+
+tbody {
+    width: 100%;
+    display: flex;
+    margin: 0;
+}
+
+td:nth-child(odd) {
+    background-color: #f1cadec2;
+    width: 100%;
+
+}
+
+td:nth-child(even) {
+    background-color: #a19999;
+    width: 100%;
+}
+
+table {
+    display: flex;
+    flex-direction: column;
+    text-align-last: start;
+    width: 800px;
+}
+
+.title {
+    display: flex;
+    background-color: rgb(237, 46, 154);
+    color: white;
+    width: 100%;
+}
+
+th {
+    display: grid;
+    width: 100%;
+}
+
