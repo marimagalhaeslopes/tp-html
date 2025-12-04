@@ -1,0 +1,12 @@
+td {
+    border-color: black;
+    border-style: ridge;
+    color: white;
+}
+
+table {
+    justify-self: center;
+    background-color: black;
+    width: 464px;
+    height: 200px;
+}

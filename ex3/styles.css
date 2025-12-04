@@ -1,53 +1,33 @@
-* {
-    padding: 0;
-}
+    body {
+        margin: 0;
+    }
 
+    .title_tr {
+        background-color: gray;
+        color: white;
+    }
 
-tr.table_box {
-    display: flex;
-    flex-direction: column;
-    align-items: start;
-    width: 250px;
-}
+    tbody {
+        display: inline-table;
+        text-align: center;
+        font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    }
 
-thead {
-    display: flex;
-    width: 100%;
-}
+    table {
+        display: grid;
+        width: 450px;
+        border-spacing: 0;
+    }
 
-tbody {
-    width: 100%;
-    display: flex;
-    margin: 0;
-}
+    th {
+        background-color: black;
+        width: 125px;
+    }
 
-td:nth-child(odd) {
-    background-color: #f1cadec2;
-    width: 100%;
+    tr:nth-child(odd) {
+        background-color: #e2a3d4;
+    }
 
-}
-
-td:nth-child(even) {
-    background-color: #a19999;
-    width: 100%;
-}
-
-table {
-    display: flex;
-    flex-direction: column;
-    text-align-last: start;
-    width: 800px;
-}
-
-.title {
-    display: flex;
-    background-color: rgb(237, 46, 154);
-    color: white;
-    width: 100%;
-}
-
-th {
-    display: grid;
-    width: 100%;
-}
-
+    tr:nth-child(even) {
+        background-color: #ffffff;
+    }
